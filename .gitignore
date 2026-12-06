@@ -1,3 +1,8 @@
 .env
 __pycache__/
 *.pyc
+
+# Secrets
+.env.local
+*.pem
+*.key
